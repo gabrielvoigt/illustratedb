@@ -1,0 +1,13 @@
+<idea-plugin>
+    <dependencies>
+        <module name="intellij.platform.frontend"/>
+        <module name="illustratedb.shared"/>
+    </dependencies>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow
+                id="ModularPlugin"
+                factoryClass="com.gabriel.toolWindow.ModularPluginToolWindowFactory"
+                icon="com.gabriel.ModularPluginIcons.ToolWindow"/>
+    </extensions>
+</idea-plugin>
